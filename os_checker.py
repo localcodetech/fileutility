@@ -6,7 +6,7 @@ import sys
 
 
 def main():
-    pass
+    print()
 
 def operating_system_checker():
 

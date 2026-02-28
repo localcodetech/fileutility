@@ -4,6 +4,8 @@
 import os
 import shutil
 
+def main():
+    print()
 
 def youtube_downloader():
     import yt_dlp
@@ -29,3 +31,8 @@ def youtube_downloader():
                 print("downloaded file has been moved to Root Downloads Folder")
             else:
                 print("no new video file downloaded")
+
+
+
+if __name__ == "__main__":
+    main()
