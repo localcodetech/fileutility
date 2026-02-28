@@ -5,6 +5,10 @@ import shutil
 import subprocess
 
 
+def main():
+    print()
+
+
 def working_with_debian_os():
 
     print("Please wait while we update & upgrade US OS ....")
@@ -51,3 +55,9 @@ def working_with_windows_os():
         print("Proceeding to next ...\n")
     else:
         subprocess.run(["winget", "install", "yt-dlp"])
+
+
+
+
+if __name__ == "__main__":
+    main()

@@ -5,7 +5,7 @@ import shutil
 
 
 def main():
-    pass
+    print(" Organising your Download folder for you. please wait ")
 
 
 def sorting_operations_Downloads():
@@ -46,9 +46,10 @@ def sorting_operations_Downloads():
                     print(e)
             elif file.endswith((".jpg", ".jpeg", ".png", ".gif", ".bmp", "webp", ".tiff", ".svg")):
                 try:
-                    shutil.move(src=f"{path}/{file}", dst=f"{path}/DOCUMENT_FILES")
+                    shutil.move(src=f"{path}/{file}", dst=f"{path}/PICTURE_FILES")
                 except (FileExistsError, FileNotFoundError) as e:
                     print(e)
+            
 
     return "Files Movies Successfully"
 
